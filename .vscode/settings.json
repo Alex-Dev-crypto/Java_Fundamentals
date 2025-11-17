@@ -1,0 +1,17 @@
+{
+    "java.debug.settings.onBuildFailureProceed": true,
+    // Turn off inline and automatic suggestions while typing in this workspace
+    "editor.quickSuggestions": {
+        "comments": "off",
+        "strings": "off",
+        "other": "off"
+    },
+    // Don't trigger suggestions automatically when typing trigger characters
+    "editor.suggestOnTriggerCharacters": false,
+    // Don't accept suggestions when pressing Enter
+    "editor.acceptSuggestionOnEnter": "off",
+    // Disable parameter hints (signature help)
+    "editor.parameterHints.enabled": false,
+    // Disable inline suggestions (e.g., AI/inline completions)
+    "editor.inlineSuggest.enabled": false
+}
